@@ -8,3 +8,4 @@ Envie o conteúdo desta pasta para o projeto Vercel que hospeda o VERMILLION e f
 O banco já foi configurado anteriormente: não execute novamente o SQL, a menos que o painel do Supabase indique que as tabelas não existem.
 
 Use somente a chave pública anon/publishable no frontend. Nunca coloque a `service_role key` no site.
+Atualização da plataforma VERMILLION.
